@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Start Gauss Run, a keyboard game with three progressively harder mazes.">
+  <title>Main menu | Gauss Run</title>
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-hub">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead"><nav class="shell topbar" aria-label="Main navigation">
+  <a class="brand" href="index.html" aria-label="Gauss Run home"><span class="brand-mark" aria-hidden="true"></span><span>Gauss <b>Run</b></span></a>
+  <ul class="top-links"><li><a href="index.html" aria-current="page">Main menu</a></li><li><a href="how-to-play.html">Instructions</a></li><li><a href="#levels">Level select</a></li></ul>
+  <details class="menu"><summary><span class="menu-lines" aria-hidden="true"></span>Menu</summary>
+    <nav class="flyout" aria-label="Game menu"><ul>
+      <li><a href="index.html" aria-current="page">Main menu</a></li>
+      <li><a href="how-to-play.html">Instructions</a></li>
+      <li><a href="levels/level-01.html"><span class="menu-count">01</span> First Passage</a></li>
+      <li><a href="levels/level-02.html"><span class="menu-count">02</span> Furnace Door</a></li>
+      <li><a href="levels/level-03.html"><span class="menu-count">03</span> Quench Track</a></li>
+    </ul></nav>
+  </details>
+</nav></header>
+<main class="shell title-screen" id="main" tabindex="-1">
+  <section class="title-card" aria-labelledby="game-title">
+    <header class="intro"><p class="eyebrow accent"><span class="rule" aria-hidden="true"></span>Main menu</p>
+      <h1 id="game-title">Gauss <em>Run</em></h1>
+      <p>Steer Gauss from the freight dock through the foundry. Find the exit in each of the three mazes.</p>
+      <nav class="title-choices" aria-label="Game choices">
+        <a class="button primary" href="how-to-play.html" id="start-game" autofocus><span class="play-icon" aria-hidden="true"></span>Start game</a>
+        <a class="button secondary" href="#levels">Level select</a>
+      </nav>
+      <p class="menu-keys"><kbd>Tab</kbd> to choose · <kbd>Enter</kbd> to open</p>
+    </header>
+    <figure class="title-illustration"><img src="images/title-art.png" width="960" height="450" alt="Gauss sprints past dock cranes beneath an orange sun."></figure>
+  </section>
+  <nav class="course" aria-labelledby="levels">
+    <header class="section-head"><h2 id="levels" tabindex="-1">Level select</h2></header>
+    <ol class="maze-list">
+      <li>
+        <a href="levels/level-01.html">
+          <span class="maze-number">Maze 01 · Easy</span>
+          <strong>First Passage</strong>
+          <span class="maze-size">4 × 3 grid</span>
+        </a>
+      </li>
+      <li>
+        <a href="levels/level-02.html">
+          <span class="maze-number">Maze 02 · Medium</span>
+          <strong>Furnace Door</strong>
+          <span class="maze-size">5 × 4 grid</span>
+        </a>
+      </li>
+      <li>
+        <a href="levels/level-03.html">
+          <span class="maze-number">Maze 03 · Hard</span>
+          <strong>Quench Track</strong>
+          <span class="maze-size">6 × 5 grid</span>
+        </a>
+      </li>
+    </ol>
+  </nav>
+</main>
+<footer class="site-footer"><section class="shell footer-inner" aria-label="Game information"><p><strong>Gauss Run</strong> <span class="footer-separator" aria-hidden="true">/</span> Unofficial Warframe fan game</p><a href="how-to-play.html">Keyboard controls</a></section></footer>
+</body></html>

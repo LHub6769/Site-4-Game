@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn the keyboard controls before entering the first maze.">
+  <title>Instructions | Gauss Run</title>
+  <link rel="icon" type="image/png" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-guide">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead"><nav class="shell topbar" aria-label="Main navigation">
+  <a class="brand" href="index.html" aria-label="Gauss Run home"><span class="brand-mark" aria-hidden="true"></span><span>Gauss <b>Run</b></span></a>
+  <ul class="top-links"><li><a href="index.html">Main menu</a></li><li><a href="how-to-play.html" aria-current="page">Instructions</a></li><li><a href="index.html#levels">Level select</a></li></ul>
+  <details class="menu"><summary><span class="menu-lines" aria-hidden="true"></span>Menu</summary>
+    <nav class="flyout" aria-label="Game menu"><ul>
+      <li><a href="index.html">Main menu</a></li>
+      <li><a href="how-to-play.html" aria-current="page">Instructions</a></li>
+      <li><a href="levels/level-01.html"><span class="menu-count">01</span> First Passage</a></li>
+      <li><a href="levels/level-02.html"><span class="menu-count">02</span> Furnace Door</a></li>
+      <li><a href="levels/level-03.html"><span class="menu-count">03</span> Quench Track</a></li>
+    </ul></nav>
+  </details>
+</nav></header>
+<main class="shell guide" id="main" tabindex="-1">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Main menu</a><span aria-hidden="true">/</span>Instructions</nav>
+<header class="level-title"><p class="eyebrow accent"><span class="rule" aria-hidden="true"></span>How to play</p><h1>Instructions</h1></header>
+<section class="guide-grid" aria-label="Maze instructions">
+  <article class="guide-panel"><h2>Steer Gauss</h2>
+    <ol class="steps"><li><h3>Look at the orange arrow</h3><p>It marks your square. Its tip shows which way you’re facing.</p></li>
+    <li><h3>Walk and turn</h3><p id="first-controls">Press <kbd>↑</kbd> to walk forward one square. Press <kbd>→</kbd> to turn right in place. Two right turns face you backward. Three turn you left.</p><p>When the map has keyboard focus, it says <strong>Arrow keys ready</strong>. Click the map or Tab back to it to resume.</p></li>
+    <li><h3>Find the green exit</h3><p>Walk through gaps in the walls. At a dead end, turn around and retrace your steps.</p></li></ol>
+    <a class="button primary" href="levels/level-01.html" id="enter-maze" aria-describedby="first-controls" autofocus>Enter maze 01</a>
+  </article>
+  <article class="guide-panel"><h2>The map and your score</h2><ul class="legend" aria-label="Map symbols"><li><i class="legend-you" aria-hidden="true"></i>Gauss</li><li><i class="legend-relay" aria-hidden="true"></i>Energy cell</li><li><i class="legend-exit" aria-hidden="true"></i>Exit</li></ul>
+    <p>Reaching the exit earns one point. Collect the violet energy cell first to finish with two.</p>
+    <p>The position readout gives your square, heading, and open passages. Columns start at A on the left. Row 1 runs along the top.</p>
+    <p><strong>Highlight open steps</strong> outlines the squares you can enter. <strong>Show coordinates</strong> labels the grid. Both choices stay set as you move.</p>
+    <p>Use <kbd>Tab</kbd> to reach links and options, <kbd>Space</kbd> to change a checkbox, and <kbd>Enter</kbd> to open a link. At the first two exits, choose <strong>Next maze</strong>. The third exit completes the game.</p>
+  </article></section></main>
+<footer class="site-footer"><section class="shell footer-inner" aria-label="Game information"><p><strong>Gauss Run</strong> <span class="footer-separator" aria-hidden="true">/</span> Unofficial Warframe fan game</p><a href="how-to-play.html">Keyboard controls</a></section></footer>
+</body></html>

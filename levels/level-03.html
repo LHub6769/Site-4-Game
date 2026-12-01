@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find the exit of a 6 by 5 keyboard maze.">
+  <title>Maze 03 · Quench Track | Gauss Run</title>
+  <link rel="icon" type="image/png" href="../images/icon.png">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body class="page-level">
+<a class="skip" href="#main">Skip to main content</a>
+<header class="masthead"><nav class="shell topbar" aria-label="Main navigation">
+  <a class="brand" href="../index.html" aria-label="Gauss Run home"><span class="brand-mark" aria-hidden="true"></span><span>Gauss <b>Run</b></span></a>
+  <ul class="top-links"><li><a href="../index.html">Main menu</a></li><li><a href="../how-to-play.html">Instructions</a></li><li><a href="../index.html#levels">Level select</a></li></ul>
+  <details class="menu"><summary><span class="menu-lines" aria-hidden="true"></span>Menu</summary>
+    <nav class="flyout" aria-label="Game menu"><ul>
+      <li><a href="../index.html">Main menu</a></li>
+      <li><a href="../how-to-play.html">Instructions</a></li>
+      <li><a href="../levels/level-01.html"><span class="menu-count">01</span> First Passage</a></li>
+      <li><a href="../levels/level-02.html"><span class="menu-count">02</span> Furnace Door</a></li>
+      <li><a href="../levels/level-03.html" aria-current="page"><span class="menu-count">03</span> Quench Track</a></li>
+    </ul></nav>
+  </details>
+</nav></header>
+<main class="shell maze-page" id="main" tabindex="-1">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html#levels">Level select</a><span aria-hidden="true">/</span><span>Foundry</span></nav>
+  <header class="level-title"><p class="eyebrow accent"><span class="rule" aria-hidden="true"></span>Maze 03 / 03</p><h1>Quench Track</h1></header>
+  <form class="maze" autocomplete="off" aria-label="Playable maze 3">
+    <section class="maze-map-panel" aria-label="Playfield">
+      <header class="map-bar"><span>6 × 5 grid</span><button type="reset" class="restart" aria-describedby="restart-note">Restart maze</button><span>Exit F3</span></header>
+      <p class="restart-note sr" id="restart-note">After restarting, press Tab to steer.</p>
+      <fieldset class="steering" id="steer-target" tabindex="-1"><legend class="sr">Keyboard controls</legend>
+        <section class="map-inset" aria-label="Track Gauss on the map">
+<figure class="board w6 h5" aria-label="Maze map">
+  <img class="floorplan" src="../images/maze-03.png" width="384" height="320" alt="Top-down floor plan of Quench Track, 6 columns by 5 rows.">
+  <span class="tile-id x0 y0" aria-hidden="true"><small>A1</small></span>
+  <span class="tile-id x1 y0" aria-hidden="true"><small>B1</small></span>
+  <span class="tile-id x2 y0" aria-hidden="true"><small>C1</small></span>
+  <span class="tile-id x3 y0" aria-hidden="true"><small>D1</small></span>
+  <span class="tile-id x4 y0" aria-hidden="true"><small>E1</small></span>
+  <span class="tile-id x5 y0" aria-hidden="true"><small>F1</small></span>
+  <span class="tile-id x0 y1" aria-hidden="true"><small>A2</small></span>
+  <span class="tile-id x1 y1" aria-hidden="true"><small>B2</small></span>
+  <span class="tile-id x2 y1" aria-hidden="true"><small>C2</small></span>
+  <span class="tile-id x3 y1" aria-hidden="true"><small>D2</small></span>
+  <span class="tile-id x4 y1" aria-hidden="true"><small>E2</small></span>
+  <span class="tile-id x5 y1" aria-hidden="true"><small>F2</small></span>
+  <span class="tile-id x0 y2" aria-hidden="true"><small>A3</small></span>
+  <span class="tile-id x1 y2" aria-hidden="true"><small>B3</small></span>
+  <span class="tile-id x2 y2" aria-hidden="true"><small>C3</small></span>
+  <span class="tile-id x3 y2" aria-hidden="true"><small>D3</small></span>
+  <span class="tile-id x4 y2" aria-hidden="true"><small>E3</small></span>
+  <span class="tile-id x5 y2" aria-hidden="true"><small>F3</small></span>
+  <span class="tile-id x0 y3" aria-hidden="true"><small>A4</small></span>
+  <span class="tile-id x1 y3" aria-hidden="true"><small>B4</small></span>
+  <span class="tile-id x2 y3" aria-hidden="true"><small>C4</small></span>
+  <span class="tile-id x3 y3" aria-hidden="true"><small>D4</small></span>
+  <span class="tile-id x4 y3" aria-hidden="true"><small>E4</small></span>
+  <span class="tile-id x5 y3" aria-hidden="true"><small>F4</small></span>
+  <span class="tile-id x0 y4" aria-hidden="true"><small>A5</small></span>
+  <span class="tile-id x1 y4" aria-hidden="true"><small>B5</small></span>
+  <span class="tile-id x2 y4" aria-hidden="true"><small>C5</small></span>
+  <span class="tile-id x3 y4" aria-hidden="true"><small>D5</small></span>
+  <span class="tile-id x4 y4" aria-hidden="true"><small>E5</small></span>
+  <span class="tile-id x5 y4" aria-hidden="true"><small>F5</small></span>
+  <span class="map-token exit-token x5 y2" aria-hidden="true"><i></i></span>
+  <span class="map-token cell-token x2 y3" aria-hidden="true"><i></i></span>
+  <span class="map-token player" aria-hidden="true"><i></i></span>
+  <span class="adjacent loc-0 x1 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-1 x2 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-1 x1 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-1 x0 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-2 x2 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-2 x1 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-3 x4 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-4 x5 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-4 x4 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-4 x3 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-5 x5 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-5 x4 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-6 x1 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-7 x1 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-7 x0 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-8 x2 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-8 x2 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-9 x4 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-9 x3 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-10 x4 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-10 x3 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-11 x5 y0" aria-hidden="true"></span>
+  <span class="adjacent loc-11 x5 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-12 x0 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-13 x2 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-13 x1 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-14 x2 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-14 x1 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-15 x3 y1" aria-hidden="true"></span>
+  <span class="adjacent loc-15 x4 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-15 x3 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-16 x4 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-16 x3 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-18 x0 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-18 x1 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-18 x0 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-19 x1 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-19 x0 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-20 x3 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-21 x3 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-21 x2 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-22 x4 y2" aria-hidden="true"></span>
+  <span class="adjacent loc-22 x5 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-23 x5 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-23 x4 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-24 x0 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-24 x1 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-25 x2 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-25 x0 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-26 x3 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-26 x1 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-27 x4 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-27 x2 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-28 x5 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-28 x3 y4" aria-hidden="true"></span>
+  <span class="adjacent loc-29 x5 y3" aria-hidden="true"></span>
+  <span class="adjacent loc-29 x4 y4" aria-hidden="true"></span>
+</figure>
+        </section>
+        <p class="key-deck" aria-hidden="true">
+          <span class="key-face walk-face"><kbd>↑</kbd> Walk forward</span>
+          <span class="key-face turn-face"><kbd>→</kbd> Turn right</span>
+        </p>
+        <p class="focus-note" aria-hidden="true"><span class="focus-on">Arrow keys ready</span><span class="focus-off">Click the map or Tab to it to use the arrow keys.</span></p>
+          <!-- Keyboard navigation group 1 -->
+          <input type="radio" name="position" id="p0-0-n-0" class="key b0 c0 dn x0 y0 bag0 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-n-1" class="key b0 c0 dn x0 y0 bag1 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-e-0" class="key b0 c0 de x0 y0 bag0" aria-label="A1, facing east" aria-describedby="steer-help" checked autofocus>
+          <input type="radio" name="position" id="p0-0-e-1" class="key b0 c0 de x0 y0 bag1" aria-label="A1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-s-0" class="key b0 c0 ds x0 y0 bag0 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-s-1" class="key b0 c0 ds x0 y0 bag1 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-w-0" class="key b0 c0 dw x0 y0 bag0 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-0-w-1" class="key b0 c0 dw x0 y0 bag1 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-n-0" class="key b0 c1 dn x1 y0 bag0 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-n-1" class="key b0 c1 dn x1 y0 bag1 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-e-0" class="key b0 c1 de x1 y0 bag0 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-e-1" class="key b0 c1 de x1 y0 bag1 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-s-0" class="key b0 c1 ds x1 y0 bag0" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-s-1" class="key b0 c1 ds x1 y0 bag1" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-w-0" class="key b0 c1 dw x1 y0 bag0 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-1-w-1" class="key b0 c1 dw x1 y0 bag1 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-n-0" class="key b0 c2 dn x2 y0 bag0 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-n-1" class="key b0 c2 dn x2 y0 bag1 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-e-0" class="key b0 c2 de x2 y0 bag0 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-e-1" class="key b0 c2 de x2 y0 bag1 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-s-0" class="key b0 c2 ds x2 y0 bag0" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-s-1" class="key b0 c2 ds x2 y0 bag1" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-w-0" class="key b0 c2 dw x2 y0 bag0" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-2-w-1" class="key b0 c2 dw x2 y0 bag1" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-n-0" class="key b0 c3 dn x3 y0 bag0 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-n-1" class="key b0 c3 dn x3 y0 bag1 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-e-0" class="key b0 c3 de x3 y0 bag0" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-e-1" class="key b0 c3 de x3 y0 bag1" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-s-0" class="key b0 c3 ds x3 y0 bag0 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-s-1" class="key b0 c3 ds x3 y0 bag1 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-w-0" class="key b0 c3 dw x3 y0 bag0 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-3-w-1" class="key b0 c3 dw x3 y0 bag1 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-n-0" class="key b0 c4 dn x4 y0 bag0 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-n-1" class="key b0 c4 dn x4 y0 bag1 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-e-0" class="key b0 c4 de x4 y0 bag0 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-e-1" class="key b0 c4 de x4 y0 bag1 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-s-0" class="key b0 c4 ds x4 y0 bag0" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-s-1" class="key b0 c4 ds x4 y0 bag1" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-w-0" class="key b0 c4 dw x4 y0 bag0 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-4-w-1" class="key b0 c4 dw x4 y0 bag1 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-n-0" class="key b0 c5 dn x5 y0 bag0 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-n-1" class="key b0 c5 dn x5 y0 bag1 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-e-0" class="key b0 c5 de x5 y0 bag0 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-e-1" class="key b0 c5 de x5 y0 bag1 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-s-0" class="key b0 c5 ds x5 y0 bag0" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-s-1" class="key b0 c5 ds x5 y0 bag1" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-w-0" class="key b0 c5 dw x5 y0 bag0" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-5-w-1" class="key b0 c5 dw x5 y0 bag1" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-n-0" class="key b0 c6 dn x0 y1 bag0 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-n-1" class="key b0 c6 dn x0 y1 bag1 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-e-0" class="key b0 c6 de x0 y1 bag0" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-e-1" class="key b0 c6 de x0 y1 bag1" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-s-0" class="key b0 c6 ds x0 y1 bag0 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-s-1" class="key b0 c6 ds x0 y1 bag1 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-w-0" class="key b0 c6 dw x0 y1 bag0 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-6-w-1" class="key b0 c6 dw x0 y1 bag1 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-n-0" class="key b0 c7 dn x1 y1 bag0" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-n-1" class="key b0 c7 dn x1 y1 bag1" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-e-0" class="key b0 c7 de x1 y1 bag0 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-e-1" class="key b0 c7 de x1 y1 bag1 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-s-0" class="key b0 c7 ds x1 y1 bag0 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-s-1" class="key b0 c7 ds x1 y1 bag1 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-w-0" class="key b0 c7 dw x1 y1 bag0" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-7-w-1" class="key b0 c7 dw x1 y1 bag1" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-n-0" class="key b0 c8 dn x2 y1 bag0 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-n-1" class="key b0 c8 dn x2 y1 bag1 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-e-0" class="key b0 c8 de x2 y1 bag0 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-e-1" class="key b0 c8 de x2 y1 bag1 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-s-0" class="key b0 c8 ds x2 y1 bag0 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-s-1" class="key b0 c8 ds x2 y1 bag1 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-w-0" class="key b0 c8 dw x2 y1 bag0 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-8-w-1" class="key b0 c8 dw x2 y1 bag1 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-n-0" class="key b0 c9 dn x3 y1 bag0 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-n-1" class="key b0 c9 dn x3 y1 bag1 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-e-0" class="key b0 c9 de x3 y1 bag0" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-e-1" class="key b0 c9 de x3 y1 bag1" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-s-0" class="key b0 c9 ds x3 y1 bag0" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-s-1" class="key b0 c9 ds x3 y1 bag1" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-w-0" class="key b0 c9 dw x3 y1 bag0 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-9-w-1" class="key b0 c9 dw x3 y1 bag1 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-n-0" class="key b0 c10 dn x4 y1 bag0" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-n-1" class="key b0 c10 dn x4 y1 bag1" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-e-0" class="key b0 c10 de x4 y1 bag0 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-e-1" class="key b0 c10 de x4 y1 bag1 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-s-0" class="key b0 c10 ds x4 y1 bag0 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-s-1" class="key b0 c10 ds x4 y1 bag1 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-w-0" class="key b0 c10 dw x4 y1 bag0" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-10-w-1" class="key b0 c10 dw x4 y1 bag1" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-n-0" class="key b0 c11 dn x5 y1 bag0 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-n-1" class="key b0 c11 dn x5 y1 bag1 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-e-0" class="key b0 c11 de x5 y1 bag0 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-e-1" class="key b0 c11 de x5 y1 bag1 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-s-0" class="key b0 c11 ds x5 y1 bag0 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-s-1" class="key b0 c11 ds x5 y1 bag1 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-w-0" class="key b0 c11 dw x5 y1 bag0 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-11-w-1" class="key b0 c11 dw x5 y1 bag1 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-n-0" class="key b0 c12 dn x0 y2 bag0 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-n-1" class="key b0 c12 dn x0 y2 bag1 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-e-0" class="key b0 c12 de x0 y2 bag0 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-e-1" class="key b0 c12 de x0 y2 bag1 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-s-0" class="key b0 c12 ds x0 y2 bag0" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-s-1" class="key b0 c12 ds x0 y2 bag1" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-w-0" class="key b0 c12 dw x0 y2 bag0 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-12-w-1" class="key b0 c12 dw x0 y2 bag1 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-n-0" class="key b0 c13 dn x1 y2 bag0 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-n-1" class="key b0 c13 dn x1 y2 bag1 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-e-0" class="key b0 c13 de x1 y2 bag0" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-e-1" class="key b0 c13 de x1 y2 bag1" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-s-0" class="key b0 c13 ds x1 y2 bag0" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-s-1" class="key b0 c13 ds x1 y2 bag1" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-w-0" class="key b0 c13 dw x1 y2 bag0 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-13-w-1" class="key b0 c13 dw x1 y2 bag1 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-n-0" class="key b0 c14 dn x2 y2 bag0" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-n-1" class="key b0 c14 dn x2 y2 bag1" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-e-0" class="key b0 c14 de x2 y2 bag0 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-e-1" class="key b0 c14 de x2 y2 bag1 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-s-0" class="key b0 c14 ds x2 y2 bag0 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-s-1" class="key b0 c14 ds x2 y2 bag1 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-w-0" class="key b0 c14 dw x2 y2 bag0" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-14-w-1" class="key b0 c14 dw x2 y2 bag1" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-n-0" class="key b0 c15 dn x3 y2 bag0 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-n-1" class="key b0 c15 dn x3 y2 bag1 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-e-0" class="key b0 c15 de x3 y2 bag0" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-e-1" class="key b0 c15 de x3 y2 bag1" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-s-0" class="key b0 c15 ds x3 y2 bag0 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-s-1" class="key b0 c15 ds x3 y2 bag1 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-w-0" class="key b0 c15 dw x3 y2 bag0 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-15-w-1" class="key b0 c15 dw x3 y2 bag1 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-n-0" class="key b0 c16 dn x4 y2 bag0 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-n-1" class="key b0 c16 dn x4 y2 bag1 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-e-0" class="key b0 c16 de x4 y2 bag0 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-e-1" class="key b0 c16 de x4 y2 bag1 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-s-0" class="key b0 c16 ds x4 y2 bag0" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-s-1" class="key b0 c16 ds x4 y2 bag1" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-w-0" class="key b0 c16 dw x4 y2 bag0" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-16-w-1" class="key b0 c16 dw x4 y2 bag1" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-n-0" class="key b0 c17 dn x5 y2 bag0 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-n-1" class="key b0 c17 dn x5 y2 bag1 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-e-0" class="key b0 c17 de x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-e-1" class="key b0 c17 de x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-s-0" class="key b0 c17 ds x5 y2 bag0 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-s-1" class="key b0 c17 ds x5 y2 bag1 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-w-0" class="key b0 c17 dw x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-17-w-1" class="key b0 c17 dw x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-n-0" class="key b0 c18 dn x0 y3 bag0 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-n-1" class="key b0 c18 dn x0 y3 bag1 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-e-0" class="key b0 c18 de x0 y3 bag0" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-e-1" class="key b0 c18 de x0 y3 bag1" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-s-0" class="key b0 c18 ds x0 y3 bag0 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-s-1" class="key b0 c18 ds x0 y3 bag1 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-w-0" class="key b0 c18 dw x0 y3 bag0 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-18-w-1" class="key b0 c18 dw x0 y3 bag1 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-n-0" class="key b0 c19 dn x1 y3 bag0" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-n-1" class="key b0 c19 dn x1 y3 bag1" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-e-0" class="key b0 c19 de x1 y3 bag0 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-e-1" class="key b0 c19 de x1 y3 bag1 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-s-0" class="key b0 c19 ds x1 y3 bag0 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-s-1" class="key b0 c19 ds x1 y3 bag1 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-w-0" class="key b0 c19 dw x1 y3 bag0" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-19-w-1" class="key b0 c19 dw x1 y3 bag1" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-20-n-1" class="key b0 c20 dn x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-20-e-1" class="key b0 c20 de x2 y3 bag1 at-bonus" aria-label="C4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-20-s-1" class="key b0 c20 ds x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-20-w-1" class="key b0 c20 dw x2 y3 bag1 from-20 from-21 at-bonus wall" aria-label="C4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-n-0" class="key b0 c21 dn x3 y3 bag0" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-n-1" class="key b0 c21 dn x3 y3 bag1" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-e-0" class="key b0 c21 de x3 y3 bag0 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-e-1" class="key b0 c21 de x3 y3 bag1 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-s-0" class="key b0 c21 ds x3 y3 bag0 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-s-1" class="key b0 c21 ds x3 y3 bag1 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-w-0" class="key b0 c21 dw x3 y3 bag0" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-21-w-1" class="key b0 c21 dw x3 y3 bag1" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-n-0" class="key b0 c22 dn x4 y3 bag0" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-n-1" class="key b0 c22 dn x4 y3 bag1" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-e-0" class="key b0 c22 de x4 y3 bag0" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-e-1" class="key b0 c22 de x4 y3 bag1" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-s-0" class="key b0 c22 ds x4 y3 bag0 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-s-1" class="key b0 c22 ds x4 y3 bag1 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-w-0" class="key b0 c22 dw x4 y3 bag0 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-22-w-1" class="key b0 c22 dw x4 y3 bag1 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-n-0" class="key b0 c23 dn x5 y3 bag0 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-n-1" class="key b0 c23 dn x5 y3 bag1 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-e-0" class="key b0 c23 de x5 y3 bag0 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-e-1" class="key b0 c23 de x5 y3 bag1 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-s-0" class="key b0 c23 ds x5 y3 bag0" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-s-1" class="key b0 c23 ds x5 y3 bag1" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-w-0" class="key b0 c23 dw x5 y3 bag0" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-23-w-1" class="key b0 c23 dw x5 y3 bag1" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-n-0" class="key b0 c24 dn x0 y4 bag0" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-n-1" class="key b0 c24 dn x0 y4 bag1" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-e-0" class="key b0 c24 de x0 y4 bag0" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-e-1" class="key b0 c24 de x0 y4 bag1" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-s-0" class="key b0 c24 ds x0 y4 bag0 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-s-1" class="key b0 c24 ds x0 y4 bag1 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-w-0" class="key b0 c24 dw x0 y4 bag0 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-24-w-1" class="key b0 c24 dw x0 y4 bag1 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-n-0" class="key b0 c25 dn x1 y4 bag0 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-n-1" class="key b0 c25 dn x1 y4 bag1 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-e-0" class="key b0 c25 de x1 y4 bag0 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-e-1" class="key b0 c25 de x1 y4 bag1 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-s-0" class="key b0 c25 ds x1 y4 bag0 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-s-1" class="key b0 c25 ds x1 y4 bag1 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-w-0" class="key b0 c25 dw x1 y4 bag0 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-25-w-1" class="key b0 c25 dw x1 y4 bag1 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-n-0" class="key b0 c26 dn x2 y4 bag0 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-n-1" class="key b0 c26 dn x2 y4 bag1 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-e-0" class="key b0 c26 de x2 y4 bag0 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-e-1" class="key b0 c26 de x2 y4 bag1 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-s-0" class="key b0 c26 ds x2 y4 bag0 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-s-1" class="key b0 c26 ds x2 y4 bag1 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-w-0" class="key b0 c26 dw x2 y4 bag0 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-26-w-1" class="key b0 c26 dw x2 y4 bag1 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-n-0" class="key b0 c27 dn x3 y4 bag0 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-n-1" class="key b0 c27 dn x3 y4 bag1 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-e-0" class="key b0 c27 de x3 y4 bag0 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-e-1" class="key b0 c27 de x3 y4 bag1 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-s-0" class="key b0 c27 ds x3 y4 bag0 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-s-1" class="key b0 c27 ds x3 y4 bag1 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-w-0" class="key b0 c27 dw x3 y4 bag0 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-27-w-1" class="key b0 c27 dw x3 y4 bag1 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-n-0" class="key b0 c28 dn x4 y4 bag0 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-n-1" class="key b0 c28 dn x4 y4 bag1 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-e-0" class="key b0 c28 de x4 y4 bag0 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-e-1" class="key b0 c28 de x4 y4 bag1 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-s-0" class="key b0 c28 ds x4 y4 bag0 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-s-1" class="key b0 c28 ds x4 y4 bag1 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-w-0" class="key b0 c28 dw x4 y4 bag0 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-28-w-1" class="key b0 c28 dw x4 y4 bag1 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-n-0" class="key b0 c29 dn x5 y4 bag0" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-n-1" class="key b0 c29 dn x5 y4 bag1" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-e-0" class="key b0 c29 de x5 y4 bag0 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-e-1" class="key b0 c29 de x5 y4 bag1 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-s-0" class="key b0 c29 ds x5 y4 bag0 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-s-1" class="key b0 c29 ds x5 y4 bag1 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-w-0" class="key b0 c29 dw x5 y4 bag0" aria-label="F5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p0-29-w-1" class="key b0 c29 dw x5 y4 bag1" aria-label="F5, facing west" aria-describedby="steer-help">
+          <!-- Keyboard navigation group 2 -->
+          <input type="radio" name="position" id="p1-0-n-0" class="key b1 c0 dn x0 y0 bag0 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-n-1" class="key b1 c0 dn x0 y0 bag1 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-e-0" class="key b1 c0 de x0 y0 bag0" aria-label="A1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-e-1" class="key b1 c0 de x0 y0 bag1" aria-label="A1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-s-0" class="key b1 c0 ds x0 y0 bag0 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-s-1" class="key b1 c0 ds x0 y0 bag1 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-w-0" class="key b1 c0 dw x0 y0 bag0 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-0-w-1" class="key b1 c0 dw x0 y0 bag1 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-n-0" class="key b1 c1 dn x1 y0 bag0 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-n-1" class="key b1 c1 dn x1 y0 bag1 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-e-0" class="key b1 c1 de x1 y0 bag0 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-e-1" class="key b1 c1 de x1 y0 bag1 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-s-0" class="key b1 c1 ds x1 y0 bag0" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-s-1" class="key b1 c1 ds x1 y0 bag1" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-w-0" class="key b1 c1 dw x1 y0 bag0 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-1-w-1" class="key b1 c1 dw x1 y0 bag1 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-n-0" class="key b1 c2 dn x2 y0 bag0 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-n-1" class="key b1 c2 dn x2 y0 bag1 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-e-0" class="key b1 c2 de x2 y0 bag0 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-e-1" class="key b1 c2 de x2 y0 bag1 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-s-0" class="key b1 c2 ds x2 y0 bag0" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-s-1" class="key b1 c2 ds x2 y0 bag1" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-w-0" class="key b1 c2 dw x2 y0 bag0" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-2-w-1" class="key b1 c2 dw x2 y0 bag1" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-n-0" class="key b1 c3 dn x3 y0 bag0 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-n-1" class="key b1 c3 dn x3 y0 bag1 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-e-0" class="key b1 c3 de x3 y0 bag0" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-e-1" class="key b1 c3 de x3 y0 bag1" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-s-0" class="key b1 c3 ds x3 y0 bag0 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-s-1" class="key b1 c3 ds x3 y0 bag1 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-w-0" class="key b1 c3 dw x3 y0 bag0 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-3-w-1" class="key b1 c3 dw x3 y0 bag1 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-n-0" class="key b1 c4 dn x4 y0 bag0 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-n-1" class="key b1 c4 dn x4 y0 bag1 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-e-0" class="key b1 c4 de x4 y0 bag0 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-e-1" class="key b1 c4 de x4 y0 bag1 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-s-0" class="key b1 c4 ds x4 y0 bag0" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-s-1" class="key b1 c4 ds x4 y0 bag1" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-w-0" class="key b1 c4 dw x4 y0 bag0 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-4-w-1" class="key b1 c4 dw x4 y0 bag1 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-n-0" class="key b1 c5 dn x5 y0 bag0 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-n-1" class="key b1 c5 dn x5 y0 bag1 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-e-0" class="key b1 c5 de x5 y0 bag0 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-e-1" class="key b1 c5 de x5 y0 bag1 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-s-0" class="key b1 c5 ds x5 y0 bag0" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-s-1" class="key b1 c5 ds x5 y0 bag1" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-w-0" class="key b1 c5 dw x5 y0 bag0" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-5-w-1" class="key b1 c5 dw x5 y0 bag1" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-n-0" class="key b1 c6 dn x0 y1 bag0 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-n-1" class="key b1 c6 dn x0 y1 bag1 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-e-0" class="key b1 c6 de x0 y1 bag0" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-e-1" class="key b1 c6 de x0 y1 bag1" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-s-0" class="key b1 c6 ds x0 y1 bag0 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-s-1" class="key b1 c6 ds x0 y1 bag1 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-w-0" class="key b1 c6 dw x0 y1 bag0 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-6-w-1" class="key b1 c6 dw x0 y1 bag1 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-n-0" class="key b1 c7 dn x1 y1 bag0" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-n-1" class="key b1 c7 dn x1 y1 bag1" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-e-0" class="key b1 c7 de x1 y1 bag0 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-e-1" class="key b1 c7 de x1 y1 bag1 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-s-0" class="key b1 c7 ds x1 y1 bag0 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-s-1" class="key b1 c7 ds x1 y1 bag1 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-w-0" class="key b1 c7 dw x1 y1 bag0" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-7-w-1" class="key b1 c7 dw x1 y1 bag1" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-n-0" class="key b1 c8 dn x2 y1 bag0 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-n-1" class="key b1 c8 dn x2 y1 bag1 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-e-0" class="key b1 c8 de x2 y1 bag0 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-e-1" class="key b1 c8 de x2 y1 bag1 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-s-0" class="key b1 c8 ds x2 y1 bag0 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-s-1" class="key b1 c8 ds x2 y1 bag1 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-w-0" class="key b1 c8 dw x2 y1 bag0 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-8-w-1" class="key b1 c8 dw x2 y1 bag1 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-n-0" class="key b1 c9 dn x3 y1 bag0 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-n-1" class="key b1 c9 dn x3 y1 bag1 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-e-0" class="key b1 c9 de x3 y1 bag0" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-e-1" class="key b1 c9 de x3 y1 bag1" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-s-0" class="key b1 c9 ds x3 y1 bag0" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-s-1" class="key b1 c9 ds x3 y1 bag1" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-w-0" class="key b1 c9 dw x3 y1 bag0 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-9-w-1" class="key b1 c9 dw x3 y1 bag1 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-n-0" class="key b1 c10 dn x4 y1 bag0" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-n-1" class="key b1 c10 dn x4 y1 bag1" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-e-0" class="key b1 c10 de x4 y1 bag0 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-e-1" class="key b1 c10 de x4 y1 bag1 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-s-0" class="key b1 c10 ds x4 y1 bag0 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-s-1" class="key b1 c10 ds x4 y1 bag1 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-w-0" class="key b1 c10 dw x4 y1 bag0" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-10-w-1" class="key b1 c10 dw x4 y1 bag1" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-n-0" class="key b1 c11 dn x5 y1 bag0 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-n-1" class="key b1 c11 dn x5 y1 bag1 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-e-0" class="key b1 c11 de x5 y1 bag0 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-e-1" class="key b1 c11 de x5 y1 bag1 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-s-0" class="key b1 c11 ds x5 y1 bag0 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-s-1" class="key b1 c11 ds x5 y1 bag1 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-w-0" class="key b1 c11 dw x5 y1 bag0 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-11-w-1" class="key b1 c11 dw x5 y1 bag1 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-n-0" class="key b1 c12 dn x0 y2 bag0 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-n-1" class="key b1 c12 dn x0 y2 bag1 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-e-0" class="key b1 c12 de x0 y2 bag0 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-e-1" class="key b1 c12 de x0 y2 bag1 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-s-0" class="key b1 c12 ds x0 y2 bag0" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-s-1" class="key b1 c12 ds x0 y2 bag1" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-w-0" class="key b1 c12 dw x0 y2 bag0 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-12-w-1" class="key b1 c12 dw x0 y2 bag1 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-n-0" class="key b1 c13 dn x1 y2 bag0 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-n-1" class="key b1 c13 dn x1 y2 bag1 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-e-0" class="key b1 c13 de x1 y2 bag0" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-e-1" class="key b1 c13 de x1 y2 bag1" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-s-0" class="key b1 c13 ds x1 y2 bag0" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-s-1" class="key b1 c13 ds x1 y2 bag1" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-w-0" class="key b1 c13 dw x1 y2 bag0 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-13-w-1" class="key b1 c13 dw x1 y2 bag1 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-n-0" class="key b1 c14 dn x2 y2 bag0" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-n-1" class="key b1 c14 dn x2 y2 bag1" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-e-0" class="key b1 c14 de x2 y2 bag0 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-e-1" class="key b1 c14 de x2 y2 bag1 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-s-0" class="key b1 c14 ds x2 y2 bag0 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-s-1" class="key b1 c14 ds x2 y2 bag1 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-w-0" class="key b1 c14 dw x2 y2 bag0" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-14-w-1" class="key b1 c14 dw x2 y2 bag1" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-n-0" class="key b1 c15 dn x3 y2 bag0 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-n-1" class="key b1 c15 dn x3 y2 bag1 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-e-0" class="key b1 c15 de x3 y2 bag0" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-e-1" class="key b1 c15 de x3 y2 bag1" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-s-0" class="key b1 c15 ds x3 y2 bag0 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-s-1" class="key b1 c15 ds x3 y2 bag1 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-w-0" class="key b1 c15 dw x3 y2 bag0 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-15-w-1" class="key b1 c15 dw x3 y2 bag1 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-n-0" class="key b1 c16 dn x4 y2 bag0 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-n-1" class="key b1 c16 dn x4 y2 bag1 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-e-0" class="key b1 c16 de x4 y2 bag0 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-e-1" class="key b1 c16 de x4 y2 bag1 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-s-0" class="key b1 c16 ds x4 y2 bag0" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-s-1" class="key b1 c16 ds x4 y2 bag1" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-w-0" class="key b1 c16 dw x4 y2 bag0" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-16-w-1" class="key b1 c16 dw x4 y2 bag1" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-n-0" class="key b1 c17 dn x5 y2 bag0 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-n-1" class="key b1 c17 dn x5 y2 bag1 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-e-0" class="key b1 c17 de x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-e-1" class="key b1 c17 de x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-s-0" class="key b1 c17 ds x5 y2 bag0 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-s-1" class="key b1 c17 ds x5 y2 bag1 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-w-0" class="key b1 c17 dw x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-17-w-1" class="key b1 c17 dw x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-n-0" class="key b1 c18 dn x0 y3 bag0 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-n-1" class="key b1 c18 dn x0 y3 bag1 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-e-0" class="key b1 c18 de x0 y3 bag0" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-e-1" class="key b1 c18 de x0 y3 bag1" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-s-0" class="key b1 c18 ds x0 y3 bag0 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-s-1" class="key b1 c18 ds x0 y3 bag1 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-w-0" class="key b1 c18 dw x0 y3 bag0 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-18-w-1" class="key b1 c18 dw x0 y3 bag1 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-n-0" class="key b1 c19 dn x1 y3 bag0" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-n-1" class="key b1 c19 dn x1 y3 bag1" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-e-0" class="key b1 c19 de x1 y3 bag0 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-e-1" class="key b1 c19 de x1 y3 bag1 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-s-0" class="key b1 c19 ds x1 y3 bag0 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-s-1" class="key b1 c19 ds x1 y3 bag1 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-w-0" class="key b1 c19 dw x1 y3 bag0" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-19-w-1" class="key b1 c19 dw x1 y3 bag1" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-20-n-1" class="key b1 c20 dn x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-20-e-1" class="key b1 c20 de x2 y3 bag1 at-bonus" aria-label="C4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-20-s-1" class="key b1 c20 ds x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-20-w-1" class="key b1 c20 dw x2 y3 bag1 from-20 from-21 at-bonus wall" aria-label="C4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-n-0" class="key b1 c21 dn x3 y3 bag0" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-n-1" class="key b1 c21 dn x3 y3 bag1" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-e-0" class="key b1 c21 de x3 y3 bag0 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-e-1" class="key b1 c21 de x3 y3 bag1 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-s-0" class="key b1 c21 ds x3 y3 bag0 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-s-1" class="key b1 c21 ds x3 y3 bag1 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-w-0" class="key b1 c21 dw x3 y3 bag0" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-21-w-1" class="key b1 c21 dw x3 y3 bag1" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-n-0" class="key b1 c22 dn x4 y3 bag0" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-n-1" class="key b1 c22 dn x4 y3 bag1" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-e-0" class="key b1 c22 de x4 y3 bag0" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-e-1" class="key b1 c22 de x4 y3 bag1" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-s-0" class="key b1 c22 ds x4 y3 bag0 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-s-1" class="key b1 c22 ds x4 y3 bag1 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-w-0" class="key b1 c22 dw x4 y3 bag0 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-22-w-1" class="key b1 c22 dw x4 y3 bag1 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-n-0" class="key b1 c23 dn x5 y3 bag0 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-n-1" class="key b1 c23 dn x5 y3 bag1 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-e-0" class="key b1 c23 de x5 y3 bag0 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-e-1" class="key b1 c23 de x5 y3 bag1 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-s-0" class="key b1 c23 ds x5 y3 bag0" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-s-1" class="key b1 c23 ds x5 y3 bag1" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-w-0" class="key b1 c23 dw x5 y3 bag0" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-23-w-1" class="key b1 c23 dw x5 y3 bag1" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-n-0" class="key b1 c24 dn x0 y4 bag0" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-n-1" class="key b1 c24 dn x0 y4 bag1" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-e-0" class="key b1 c24 de x0 y4 bag0" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-e-1" class="key b1 c24 de x0 y4 bag1" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-s-0" class="key b1 c24 ds x0 y4 bag0 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-s-1" class="key b1 c24 ds x0 y4 bag1 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-w-0" class="key b1 c24 dw x0 y4 bag0 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-24-w-1" class="key b1 c24 dw x0 y4 bag1 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-n-0" class="key b1 c25 dn x1 y4 bag0 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-n-1" class="key b1 c25 dn x1 y4 bag1 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-e-0" class="key b1 c25 de x1 y4 bag0 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-e-1" class="key b1 c25 de x1 y4 bag1 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-s-0" class="key b1 c25 ds x1 y4 bag0 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-s-1" class="key b1 c25 ds x1 y4 bag1 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-w-0" class="key b1 c25 dw x1 y4 bag0 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-25-w-1" class="key b1 c25 dw x1 y4 bag1 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-n-0" class="key b1 c26 dn x2 y4 bag0 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-n-1" class="key b1 c26 dn x2 y4 bag1 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-e-0" class="key b1 c26 de x2 y4 bag0 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-e-1" class="key b1 c26 de x2 y4 bag1 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-s-0" class="key b1 c26 ds x2 y4 bag0 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-s-1" class="key b1 c26 ds x2 y4 bag1 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-w-0" class="key b1 c26 dw x2 y4 bag0 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-26-w-1" class="key b1 c26 dw x2 y4 bag1 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-n-0" class="key b1 c27 dn x3 y4 bag0 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-n-1" class="key b1 c27 dn x3 y4 bag1 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-e-0" class="key b1 c27 de x3 y4 bag0 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-e-1" class="key b1 c27 de x3 y4 bag1 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-s-0" class="key b1 c27 ds x3 y4 bag0 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-s-1" class="key b1 c27 ds x3 y4 bag1 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-w-0" class="key b1 c27 dw x3 y4 bag0 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-27-w-1" class="key b1 c27 dw x3 y4 bag1 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-n-0" class="key b1 c28 dn x4 y4 bag0 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-n-1" class="key b1 c28 dn x4 y4 bag1 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-e-0" class="key b1 c28 de x4 y4 bag0 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-e-1" class="key b1 c28 de x4 y4 bag1 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-s-0" class="key b1 c28 ds x4 y4 bag0 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-s-1" class="key b1 c28 ds x4 y4 bag1 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-w-0" class="key b1 c28 dw x4 y4 bag0 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-28-w-1" class="key b1 c28 dw x4 y4 bag1 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-n-0" class="key b1 c29 dn x5 y4 bag0" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-n-1" class="key b1 c29 dn x5 y4 bag1" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-e-0" class="key b1 c29 de x5 y4 bag0 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-e-1" class="key b1 c29 de x5 y4 bag1 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-s-0" class="key b1 c29 ds x5 y4 bag0 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-s-1" class="key b1 c29 ds x5 y4 bag1 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-w-0" class="key b1 c29 dw x5 y4 bag0" aria-label="F5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p1-29-w-1" class="key b1 c29 dw x5 y4 bag1" aria-label="F5, facing west" aria-describedby="steer-help">
+          <!-- Keyboard navigation group 3 -->
+          <input type="radio" name="position" id="p2-0-n-0" class="key b2 c0 dn x0 y0 bag0 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-n-1" class="key b2 c0 dn x0 y0 bag1 from-0 wall" aria-label="A1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-e-0" class="key b2 c0 de x0 y0 bag0" aria-label="A1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-e-1" class="key b2 c0 de x0 y0 bag1" aria-label="A1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-s-0" class="key b2 c0 ds x0 y0 bag0 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-s-1" class="key b2 c0 ds x0 y0 bag1 from-0 wall" aria-label="A1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-w-0" class="key b2 c0 dw x0 y0 bag0 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-0-w-1" class="key b2 c0 dw x0 y0 bag1 from-0 from-1 wall" aria-label="A1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-n-0" class="key b2 c1 dn x1 y0 bag0 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-n-1" class="key b2 c1 dn x1 y0 bag1 from-1 from-7 wall" aria-label="B1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-e-0" class="key b2 c1 de x1 y0 bag0 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-e-1" class="key b2 c1 de x1 y0 bag1 from-0" aria-label="B1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-s-0" class="key b2 c1 ds x1 y0 bag0" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-s-1" class="key b2 c1 ds x1 y0 bag1" aria-label="B1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-w-0" class="key b2 c1 dw x1 y0 bag0 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-1-w-1" class="key b2 c1 dw x1 y0 bag1 from-2" aria-label="B1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-n-0" class="key b2 c2 dn x2 y0 bag0 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-n-1" class="key b2 c2 dn x2 y0 bag1 from-2 from-8 wall" aria-label="C1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-e-0" class="key b2 c2 de x2 y0 bag0 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-e-1" class="key b2 c2 de x2 y0 bag1 from-1 from-2 wall" aria-label="C1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-s-0" class="key b2 c2 ds x2 y0 bag0" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-s-1" class="key b2 c2 ds x2 y0 bag1" aria-label="C1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-w-0" class="key b2 c2 dw x2 y0 bag0" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-2-w-1" class="key b2 c2 dw x2 y0 bag1" aria-label="C1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-n-0" class="key b2 c3 dn x3 y0 bag0 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-n-1" class="key b2 c3 dn x3 y0 bag1 from-3 wall" aria-label="D1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-e-0" class="key b2 c3 de x3 y0 bag0" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-e-1" class="key b2 c3 de x3 y0 bag1" aria-label="D1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-s-0" class="key b2 c3 ds x3 y0 bag0 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-s-1" class="key b2 c3 ds x3 y0 bag1 from-3 wall" aria-label="D1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-w-0" class="key b2 c3 dw x3 y0 bag0 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-3-w-1" class="key b2 c3 dw x3 y0 bag1 from-3 from-4 wall" aria-label="D1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-n-0" class="key b2 c4 dn x4 y0 bag0 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-n-1" class="key b2 c4 dn x4 y0 bag1 from-4 from-10 wall" aria-label="E1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-e-0" class="key b2 c4 de x4 y0 bag0 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-e-1" class="key b2 c4 de x4 y0 bag1 from-3" aria-label="E1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-s-0" class="key b2 c4 ds x4 y0 bag0" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-s-1" class="key b2 c4 ds x4 y0 bag1" aria-label="E1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-w-0" class="key b2 c4 dw x4 y0 bag0 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-4-w-1" class="key b2 c4 dw x4 y0 bag1 from-5" aria-label="E1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-n-0" class="key b2 c5 dn x5 y0 bag0 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-n-1" class="key b2 c5 dn x5 y0 bag1 from-5 from-11 wall" aria-label="F1, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-e-0" class="key b2 c5 de x5 y0 bag0 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-e-1" class="key b2 c5 de x5 y0 bag1 from-4 from-5 wall" aria-label="F1, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-s-0" class="key b2 c5 ds x5 y0 bag0" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-s-1" class="key b2 c5 ds x5 y0 bag1" aria-label="F1, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-w-0" class="key b2 c5 dw x5 y0 bag0" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-5-w-1" class="key b2 c5 dw x5 y0 bag1" aria-label="F1, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-n-0" class="key b2 c6 dn x0 y1 bag0 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-n-1" class="key b2 c6 dn x0 y1 bag1 from-6 wall" aria-label="A2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-e-0" class="key b2 c6 de x0 y1 bag0" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-e-1" class="key b2 c6 de x0 y1 bag1" aria-label="A2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-s-0" class="key b2 c6 ds x0 y1 bag0 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-s-1" class="key b2 c6 ds x0 y1 bag1 from-6 wall" aria-label="A2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-w-0" class="key b2 c6 dw x0 y1 bag0 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-6-w-1" class="key b2 c6 dw x0 y1 bag1 from-6 from-7 wall" aria-label="A2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-n-0" class="key b2 c7 dn x1 y1 bag0" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-n-1" class="key b2 c7 dn x1 y1 bag1" aria-label="B2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-e-0" class="key b2 c7 de x1 y1 bag0 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-e-1" class="key b2 c7 de x1 y1 bag1 from-6 from-7 wall" aria-label="B2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-s-0" class="key b2 c7 ds x1 y1 bag0 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-s-1" class="key b2 c7 ds x1 y1 bag1 from-1 from-7 wall" aria-label="B2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-w-0" class="key b2 c7 dw x1 y1 bag0" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-7-w-1" class="key b2 c7 dw x1 y1 bag1" aria-label="B2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-n-0" class="key b2 c8 dn x2 y1 bag0 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-n-1" class="key b2 c8 dn x2 y1 bag1 from-14" aria-label="C2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-e-0" class="key b2 c8 de x2 y1 bag0 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-e-1" class="key b2 c8 de x2 y1 bag1 from-8 wall" aria-label="C2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-s-0" class="key b2 c8 ds x2 y1 bag0 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-s-1" class="key b2 c8 ds x2 y1 bag1 from-2" aria-label="C2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-w-0" class="key b2 c8 dw x2 y1 bag0 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-8-w-1" class="key b2 c8 dw x2 y1 bag1 from-8 wall" aria-label="C2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-n-0" class="key b2 c9 dn x3 y1 bag0 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-n-1" class="key b2 c9 dn x3 y1 bag1 from-9 from-15 wall" aria-label="D2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-e-0" class="key b2 c9 de x3 y1 bag0" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-e-1" class="key b2 c9 de x3 y1 bag1" aria-label="D2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-s-0" class="key b2 c9 ds x3 y1 bag0" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-s-1" class="key b2 c9 ds x3 y1 bag1" aria-label="D2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-w-0" class="key b2 c9 dw x3 y1 bag0 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-9-w-1" class="key b2 c9 dw x3 y1 bag1 from-9 from-10 wall" aria-label="D2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-n-0" class="key b2 c10 dn x4 y1 bag0" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-n-1" class="key b2 c10 dn x4 y1 bag1" aria-label="E2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-e-0" class="key b2 c10 de x4 y1 bag0 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-e-1" class="key b2 c10 de x4 y1 bag1 from-9 from-10 wall" aria-label="E2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-s-0" class="key b2 c10 ds x4 y1 bag0 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-s-1" class="key b2 c10 ds x4 y1 bag1 from-4 from-10 wall" aria-label="E2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-w-0" class="key b2 c10 dw x4 y1 bag0" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-10-w-1" class="key b2 c10 dw x4 y1 bag1" aria-label="E2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-n-0" class="key b2 c11 dn x5 y1 bag0 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-n-1" class="key b2 c11 dn x5 y1 bag1 from-17" aria-label="F2, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-e-0" class="key b2 c11 de x5 y1 bag0 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-e-1" class="key b2 c11 de x5 y1 bag1 from-11 wall" aria-label="F2, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-s-0" class="key b2 c11 ds x5 y1 bag0 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-s-1" class="key b2 c11 ds x5 y1 bag1 from-5" aria-label="F2, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-w-0" class="key b2 c11 dw x5 y1 bag0 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-11-w-1" class="key b2 c11 dw x5 y1 bag1 from-11 wall" aria-label="F2, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-n-0" class="key b2 c12 dn x0 y2 bag0 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-n-1" class="key b2 c12 dn x0 y2 bag1 from-12 from-18 wall" aria-label="A3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-e-0" class="key b2 c12 de x0 y2 bag0 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-e-1" class="key b2 c12 de x0 y2 bag1 from-12 wall" aria-label="A3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-s-0" class="key b2 c12 ds x0 y2 bag0" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-s-1" class="key b2 c12 ds x0 y2 bag1" aria-label="A3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-w-0" class="key b2 c12 dw x0 y2 bag0 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-12-w-1" class="key b2 c12 dw x0 y2 bag1 from-12 wall" aria-label="A3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-n-0" class="key b2 c13 dn x1 y2 bag0 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-n-1" class="key b2 c13 dn x1 y2 bag1 from-13 from-19 wall" aria-label="B3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-e-0" class="key b2 c13 de x1 y2 bag0" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-e-1" class="key b2 c13 de x1 y2 bag1" aria-label="B3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-s-0" class="key b2 c13 ds x1 y2 bag0" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-s-1" class="key b2 c13 ds x1 y2 bag1" aria-label="B3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-w-0" class="key b2 c13 dw x1 y2 bag0 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-13-w-1" class="key b2 c13 dw x1 y2 bag1 from-13 from-14 wall" aria-label="B3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-n-0" class="key b2 c14 dn x2 y2 bag0" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-n-1" class="key b2 c14 dn x2 y2 bag1" aria-label="C3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-e-0" class="key b2 c14 de x2 y2 bag0 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-e-1" class="key b2 c14 de x2 y2 bag1 from-13 from-14 wall" aria-label="C3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-s-0" class="key b2 c14 ds x2 y2 bag0 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-s-1" class="key b2 c14 ds x2 y2 bag1 from-8 from-14 wall" aria-label="C3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-w-0" class="key b2 c14 dw x2 y2 bag0" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-14-w-1" class="key b2 c14 dw x2 y2 bag1" aria-label="C3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-n-0" class="key b2 c15 dn x3 y2 bag0 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-n-1" class="key b2 c15 dn x3 y2 bag1 from-21" aria-label="D3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-e-0" class="key b2 c15 de x3 y2 bag0" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-e-1" class="key b2 c15 de x3 y2 bag1" aria-label="D3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-s-0" class="key b2 c15 ds x3 y2 bag0 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-s-1" class="key b2 c15 ds x3 y2 bag1 from-9" aria-label="D3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-w-0" class="key b2 c15 dw x3 y2 bag0 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-15-w-1" class="key b2 c15 dw x3 y2 bag1 from-15 from-16 wall" aria-label="D3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-n-0" class="key b2 c16 dn x4 y2 bag0 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-n-1" class="key b2 c16 dn x4 y2 bag1 from-16 from-22 wall" aria-label="E3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-e-0" class="key b2 c16 de x4 y2 bag0 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-e-1" class="key b2 c16 de x4 y2 bag1 from-15 from-16 wall" aria-label="E3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-s-0" class="key b2 c16 ds x4 y2 bag0" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-s-1" class="key b2 c16 ds x4 y2 bag1" aria-label="E3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-w-0" class="key b2 c16 dw x4 y2 bag0" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-16-w-1" class="key b2 c16 dw x4 y2 bag1" aria-label="E3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-n-0" class="key b2 c17 dn x5 y2 bag0 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-n-1" class="key b2 c17 dn x5 y2 bag1 at-exit" aria-label="F3, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-e-0" class="key b2 c17 de x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-e-1" class="key b2 c17 de x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-s-0" class="key b2 c17 ds x5 y2 bag0 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-s-1" class="key b2 c17 ds x5 y2 bag1 from-11 from-17 at-exit wall" aria-label="F3, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-w-0" class="key b2 c17 dw x5 y2 bag0 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-17-w-1" class="key b2 c17 dw x5 y2 bag1 from-17 at-exit wall" aria-label="F3, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-n-0" class="key b2 c18 dn x0 y3 bag0 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-n-1" class="key b2 c18 dn x0 y3 bag1 from-24" aria-label="A4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-e-0" class="key b2 c18 de x0 y3 bag0" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-e-1" class="key b2 c18 de x0 y3 bag1" aria-label="A4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-s-0" class="key b2 c18 ds x0 y3 bag0 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-s-1" class="key b2 c18 ds x0 y3 bag1 from-12" aria-label="A4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-w-0" class="key b2 c18 dw x0 y3 bag0 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-18-w-1" class="key b2 c18 dw x0 y3 bag1 from-18 from-19 wall" aria-label="A4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-n-0" class="key b2 c19 dn x1 y3 bag0" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-n-1" class="key b2 c19 dn x1 y3 bag1" aria-label="B4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-e-0" class="key b2 c19 de x1 y3 bag0 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-e-1" class="key b2 c19 de x1 y3 bag1 from-18 from-19 wall" aria-label="B4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-s-0" class="key b2 c19 ds x1 y3 bag0 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-s-1" class="key b2 c19 ds x1 y3 bag1 from-13 from-19 wall" aria-label="B4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-w-0" class="key b2 c19 dw x1 y3 bag0" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-19-w-1" class="key b2 c19 dw x1 y3 bag1" aria-label="B4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-20-n-1" class="key b2 c20 dn x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-20-e-1" class="key b2 c20 de x2 y3 bag1 at-bonus" aria-label="C4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-20-s-1" class="key b2 c20 ds x2 y3 bag1 from-20 at-bonus wall" aria-label="C4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-20-w-1" class="key b2 c20 dw x2 y3 bag1 from-20 from-21 at-bonus wall" aria-label="C4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-n-0" class="key b2 c21 dn x3 y3 bag0" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-n-1" class="key b2 c21 dn x3 y3 bag1" aria-label="D4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-e-0" class="key b2 c21 de x3 y3 bag0 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-e-1" class="key b2 c21 de x3 y3 bag1 from-20 from-21 wall" aria-label="D4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-s-0" class="key b2 c21 ds x3 y3 bag0 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-s-1" class="key b2 c21 ds x3 y3 bag1 from-15 from-21 wall" aria-label="D4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-w-0" class="key b2 c21 dw x3 y3 bag0" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-21-w-1" class="key b2 c21 dw x3 y3 bag1" aria-label="D4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-n-0" class="key b2 c22 dn x4 y3 bag0" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-n-1" class="key b2 c22 dn x4 y3 bag1" aria-label="E4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-e-0" class="key b2 c22 de x4 y3 bag0" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-e-1" class="key b2 c22 de x4 y3 bag1" aria-label="E4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-s-0" class="key b2 c22 ds x4 y3 bag0 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-s-1" class="key b2 c22 ds x4 y3 bag1 from-16 from-22 wall" aria-label="E4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-w-0" class="key b2 c22 dw x4 y3 bag0 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-22-w-1" class="key b2 c22 dw x4 y3 bag1 from-22 from-23 wall" aria-label="E4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-n-0" class="key b2 c23 dn x5 y3 bag0 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-n-1" class="key b2 c23 dn x5 y3 bag1 from-23 from-29 wall" aria-label="F4, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-e-0" class="key b2 c23 de x5 y3 bag0 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-e-1" class="key b2 c23 de x5 y3 bag1 from-22 from-23 wall" aria-label="F4, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-s-0" class="key b2 c23 ds x5 y3 bag0" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-s-1" class="key b2 c23 ds x5 y3 bag1" aria-label="F4, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-w-0" class="key b2 c23 dw x5 y3 bag0" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-23-w-1" class="key b2 c23 dw x5 y3 bag1" aria-label="F4, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-n-0" class="key b2 c24 dn x0 y4 bag0" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-n-1" class="key b2 c24 dn x0 y4 bag1" aria-label="A5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-e-0" class="key b2 c24 de x0 y4 bag0" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-e-1" class="key b2 c24 de x0 y4 bag1" aria-label="A5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-s-0" class="key b2 c24 ds x0 y4 bag0 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-s-1" class="key b2 c24 ds x0 y4 bag1 from-18 from-24 wall" aria-label="A5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-w-0" class="key b2 c24 dw x0 y4 bag0 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-24-w-1" class="key b2 c24 dw x0 y4 bag1 from-24 from-25 wall" aria-label="A5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-n-0" class="key b2 c25 dn x1 y4 bag0 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-n-1" class="key b2 c25 dn x1 y4 bag1 from-25 wall" aria-label="B5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-e-0" class="key b2 c25 de x1 y4 bag0 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-e-1" class="key b2 c25 de x1 y4 bag1 from-24" aria-label="B5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-s-0" class="key b2 c25 ds x1 y4 bag0 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-s-1" class="key b2 c25 ds x1 y4 bag1 from-25 wall" aria-label="B5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-w-0" class="key b2 c25 dw x1 y4 bag0 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-25-w-1" class="key b2 c25 dw x1 y4 bag1 from-26" aria-label="B5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-n-0" class="key b2 c26 dn x2 y4 bag0 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-n-1" class="key b2 c26 dn x2 y4 bag1 from-26 wall" aria-label="C5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-e-0" class="key b2 c26 de x2 y4 bag0 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-e-1" class="key b2 c26 de x2 y4 bag1 from-25" aria-label="C5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-s-0" class="key b2 c26 ds x2 y4 bag0 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-s-1" class="key b2 c26 ds x2 y4 bag1 from-26 wall" aria-label="C5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-w-0" class="key b2 c26 dw x2 y4 bag0 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-26-w-1" class="key b2 c26 dw x2 y4 bag1 from-27" aria-label="C5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-n-0" class="key b2 c27 dn x3 y4 bag0 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-n-1" class="key b2 c27 dn x3 y4 bag1 from-27 wall" aria-label="D5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-e-0" class="key b2 c27 de x3 y4 bag0 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-e-1" class="key b2 c27 de x3 y4 bag1 from-26" aria-label="D5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-s-0" class="key b2 c27 ds x3 y4 bag0 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-s-1" class="key b2 c27 ds x3 y4 bag1 from-27 wall" aria-label="D5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-w-0" class="key b2 c27 dw x3 y4 bag0 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-27-w-1" class="key b2 c27 dw x3 y4 bag1 from-28" aria-label="D5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-n-0" class="key b2 c28 dn x4 y4 bag0 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-n-1" class="key b2 c28 dn x4 y4 bag1 from-28 wall" aria-label="E5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-e-0" class="key b2 c28 de x4 y4 bag0 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-e-1" class="key b2 c28 de x4 y4 bag1 from-27" aria-label="E5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-s-0" class="key b2 c28 ds x4 y4 bag0 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-s-1" class="key b2 c28 ds x4 y4 bag1 from-28 wall" aria-label="E5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-w-0" class="key b2 c28 dw x4 y4 bag0 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-28-w-1" class="key b2 c28 dw x4 y4 bag1 from-29" aria-label="E5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-n-0" class="key b2 c29 dn x5 y4 bag0" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-n-1" class="key b2 c29 dn x5 y4 bag1" aria-label="F5, facing north" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-e-0" class="key b2 c29 de x5 y4 bag0 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-e-1" class="key b2 c29 de x5 y4 bag1 from-28 from-29 wall" aria-label="F5, facing east" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-s-0" class="key b2 c29 ds x5 y4 bag0 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-s-1" class="key b2 c29 ds x5 y4 bag1 from-23 from-29 wall" aria-label="F5, facing south" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-w-0" class="key b2 c29 dw x5 y4 bag0" aria-label="F5, facing west" aria-describedby="steer-help">
+          <input type="radio" name="position" id="p2-29-w-1" class="key b2 c29 dw x5 y4 bag1" aria-label="F5, facing west" aria-describedby="steer-help">
+      </fieldset>
+      <ul class="legend" aria-label="Map symbols"><li><i class="legend-you" aria-hidden="true"></i>Gauss</li><li><i class="legend-relay" aria-hidden="true"></i>Energy cell</li><li><i class="legend-exit" aria-hidden="true"></i>Exit</li></ul>
+    </section>
+    <section class="console" aria-labelledby="console-title">
+      <p class="eyebrow accent">Navigation</p><h2 id="console-title">Find the exit</h2>
+      <p class="goal">Reach the green doorway at <strong>F3</strong>. The violet energy cell at <strong>C4</strong> earns a bonus point.</p>
+      <section class="telemetry" aria-label="Current position and score">
+        <p class="position-info" role="status" aria-atomic="true">Position <strong class="pos-text"><span class="only loc-0">A1</span>
+<span class="only loc-1">B1</span>
+<span class="only loc-2">C1</span>
+<span class="only loc-3">D1</span>
+<span class="only loc-4">E1</span>
+<span class="only loc-5">F1</span>
+<span class="only loc-6">A2</span>
+<span class="only loc-7">B2</span>
+<span class="only loc-8">C2</span>
+<span class="only loc-9">D2</span>
+<span class="only loc-10">E2</span>
+<span class="only loc-11">F2</span>
+<span class="only loc-12">A3</span>
+<span class="only loc-13">B3</span>
+<span class="only loc-14">C3</span>
+<span class="only loc-15">D3</span>
+<span class="only loc-16">E3</span>
+<span class="only loc-17">F3</span>
+<span class="only loc-18">A4</span>
+<span class="only loc-19">B4</span>
+<span class="only loc-20">C4</span>
+<span class="only loc-21">D4</span>
+<span class="only loc-22">E4</span>
+<span class="only loc-23">F4</span>
+<span class="only loc-24">A5</span>
+<span class="only loc-25">B5</span>
+<span class="only loc-26">C5</span>
+<span class="only loc-27">D5</span>
+<span class="only loc-28">E5</span>
+<span class="only loc-29">F5</span></strong> · Facing <strong class="bearing"><span class="only facing-n">north</span><span class="only facing-e">east</span><span class="only facing-s">south</span><span class="only facing-w">west</span></strong><br>Open passages <span class="passage-text"><span class="only loc-0">east</span>
+<span class="only loc-1">east, south, west</span>
+<span class="only loc-2">south, west</span>
+<span class="only loc-3">east</span>
+<span class="only loc-4">east, south, west</span>
+<span class="only loc-5">south, west</span>
+<span class="only loc-6">east</span>
+<span class="only loc-7">north, west</span>
+<span class="only loc-8">north, south</span>
+<span class="only loc-9">east, south</span>
+<span class="only loc-10">north, west</span>
+<span class="only loc-11">north, south</span>
+<span class="only loc-12">south</span>
+<span class="only loc-13">east, south</span>
+<span class="only loc-14">north, west</span>
+<span class="only loc-15">north, east, south</span>
+<span class="only loc-16">south, west</span>
+<span class="only loc-17">north</span>
+<span class="only loc-18">north, east, south</span>
+<span class="only loc-19">north, west</span>
+<span class="only loc-20">east</span>
+<span class="only loc-21">north, west</span>
+<span class="only loc-22">north, east</span>
+<span class="only loc-23">south, west</span>
+<span class="only loc-24">north, east</span>
+<span class="only loc-25">east, west</span>
+<span class="only loc-26">east, west</span>
+<span class="only loc-27">east, west</span>
+<span class="only loc-28">east, west</span>
+<span class="only loc-29">north, west</span></span>.<span class="wall-notice"> Wall ahead.</span></p>
+        <output class="score" aria-live="polite" aria-atomic="true"><span>Level score</span><b><span class="score-n zero">0</span><span class="score-n one">1</span><span class="score-n two">2</span><span class="sr"> of </span><span aria-hidden="true"> / </span>2</b></output>
+      </section>
+      <p id="steer-help" class="steer-help">Press ↑ to walk one square in the direction Gauss faces. Press → to turn right in place.</p>
+      <section class="result" role="status" aria-labelledby="result-title"><h3 id="result-title">Extraction complete</h3><p class="exit-basic">You reached the exit.</p><p class="exit-bonus">You reached the exit with the energy cell.</p><a class="button primary advance" href="../index.html">Return to main menu</a></section>
+      <fieldset class="map-options"><legend>Map options</legend>
+        <label><input type="checkbox" id="hints" class="hints"> Highlight open steps</label>
+        <label><input type="checkbox" id="coordinates" class="coordinates"> Show coordinates</label>
+      </fieldset>
+    </section>
+  </form>
+  <nav class="underboard" aria-label="Level options"><a href="#field-guide">Keyboard help</a><a href="../index.html">Main menu</a></nav>
+  <aside class="field-guide" id="field-guide" tabindex="-1" aria-labelledby="help-title"><h2 id="help-title">Keyboard help</h2><p>When the map says “Arrow keys ready”, press ↑ to walk and → to turn right. Two right turns face you back the way you came. At a wall, turn toward an open passage.</p><a href="#steer-target">Back to maze controls</a></aside>
+</main>
+<footer class="site-footer"><section class="shell footer-inner" aria-label="Game information"><p><strong>Gauss Run</strong> <span class="footer-separator" aria-hidden="true">/</span> Unofficial Warframe fan game</p><a href="../how-to-play.html">Keyboard controls</a></section></footer>
+</body></html>
